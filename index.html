@@ -10,44 +10,69 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
     <link rel="canonical" href="https://vmadmax.github.io/ausmalbilder-kostenlos/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            color: #1f2937;
+            font-family: 'Patrick Hand', 'Nunito', ui-sans-serif, system-ui, sans-serif;
+            color: #4a3728;
             line-height: 1.6;
-            background: #fafafa;
+            background: #fdf6e3;
+            font-size: 17px;
         }
 
         .hero {
-            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            background: linear-gradient(135deg, #2e5888, #3b6fa9);
             color: white;
             text-align: center;
             padding: 64px 24px;
         }
-        .hero h1 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; }
-        .hero p { font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto 28px; }
+        .hero h1 {
+            font-family: 'Caveat', 'Patrick Hand', cursive;
+            font-size: 2.4rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .hero p { font-size: 1.15rem; opacity: 0.9; max-width: 600px; margin: 0 auto 28px; }
         .btn {
             display: inline-block;
-            background: white;
-            color: #4f46e5;
-            font-weight: 600;
+            background: #efbb23;
+            color: #2c1810;
+            font-weight: 700;
             padding: 14px 36px;
             border-radius: 99px;
             text-decoration: none;
-            font-size: 1rem;
+            font-size: 1.05rem;
+            font-family: 'Patrick Hand', cursive;
             transition: transform 0.2s, box-shadow 0.2s;
         }
-        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); background: #f4d933; }
+
+        .rainbow-bar {
+            height: 4px;
+            background: repeating-linear-gradient(
+                90deg,
+                #c94447 0px, #c94447 40px, transparent 40px, transparent 44px,
+                #e67e22 44px, #e67e22 84px, transparent 84px, transparent 88px,
+                #efbb23 88px, #efbb23 128px, transparent 128px, transparent 132px,
+                #5da845 132px, #5da845 172px, transparent 172px, transparent 176px,
+                #3b6fa9 176px, #3b6fa9 216px, transparent 216px, transparent 220px,
+                #9b59b6 220px, #9b59b6 260px, transparent 260px, transparent 264px
+            );
+            opacity: 0.7;
+        }
 
         .container { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
 
         .section-title {
-            font-size: 1.5rem;
+            font-family: 'Caveat', 'Patrick Hand', cursive;
+            font-size: 1.8rem;
             font-weight: 700;
             text-align: center;
             margin-bottom: 32px;
-            color: #1f2937;
+            color: #2c1810;
         }
 
         .categories {
@@ -57,8 +82,8 @@
             margin-bottom: 48px;
         }
         .card {
-            background: white;
-            border: 1px solid #e5e7eb;
+            background: #fffef9;
+            border: 1px solid #f5e6c8;
             border-radius: 12px;
             padding: 28px 24px;
             text-decoration: none;
@@ -66,52 +91,56 @@
             transition: box-shadow 0.2s, transform 0.2s;
             display: block;
         }
-        .card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); transform: translateY(-2px); }
+        .card:hover { box-shadow: 0 4px 20px rgba(44,24,16,0.08); transform: translateY(-4px) rotate(0deg); }
         .card .emoji { font-size: 2.5rem; margin-bottom: 12px; }
-        .card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 4px; }
-        .card p { font-size: 0.9rem; color: #6b7280; }
+        .card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; color: #2c1810; }
+        .card p { font-size: 0.95rem; color: #7a6455; }
 
-        .info-section { background: white; border-radius: 16px; border: 1px solid #e5e7eb; padding: 40px 32px; margin-bottom: 48px; }
+        .info-section { background: #fffef9; border-radius: 16px; border: 1px solid #f5e6c8; padding: 40px 32px; margin-bottom: 48px; }
         .info-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 24px;
         }
-        .info-item h3 { font-size: 1rem; font-weight: 600; color: #4f46e5; margin-bottom: 6px; }
-        .info-item p { font-size: 0.9rem; color: #4b5563; }
+        .info-item h3 { font-size: 1.05rem; font-weight: 700; color: #3b6fa9; margin-bottom: 6px; }
+        .info-item p { font-size: 0.95rem; color: #7a6455; }
 
         .features { list-style: none; padding: 0; }
         .features li {
             padding: 12px 0;
-            border-bottom: 1px solid #f3f4f6;
-            font-size: 1rem;
-            color: #374151;
+            border-bottom: 1px solid #f5e6c8;
+            font-size: 1.05rem;
+            color: #4a3728;
         }
         .features li:last-child { border-bottom: none; }
-        .features li::before { content: "✓ "; color: #4f46e5; font-weight: 700; }
+        .features li::before { content: "✓ "; color: #5da845; font-weight: 700; }
 
         .cta {
-            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            background: linear-gradient(135deg, #2e5888, #3b6fa9);
             color: white;
             text-align: center;
             padding: 48px 24px;
             border-radius: 16px;
             margin-bottom: 48px;
         }
-        .cta h2 { font-size: 1.5rem; margin-bottom: 12px; }
+        .cta h2 {
+            font-family: 'Caveat', 'Patrick Hand', cursive;
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
         .cta p { opacity: 0.9; margin-bottom: 24px; max-width: 500px; margin-left: auto; margin-right: auto; }
 
         footer {
             text-align: center;
             padding: 32px 24px;
-            color: #9ca3af;
-            font-size: 0.85rem;
+            color: #b8a898;
+            font-size: 0.9rem;
         }
-        footer a { color: #4f46e5; text-decoration: none; }
+        footer a { color: #3b6fa9; text-decoration: none; }
         footer a:hover { text-decoration: underline; }
 
         @media (max-width: 600px) {
-            .hero h1 { font-size: 1.5rem; }
+            .hero h1 { font-size: 1.8rem; }
             .hero { padding: 48px 20px; }
             .container { padding: 32px 16px; }
         }
@@ -123,6 +152,7 @@
         <p>Hunderte Malvorlagen als PDF — sofort ausdrucken, ohne Anmeldung. Dinosaurier, Einhörner, Tiere, Fahrzeuge und mehr.</p>
         <a class="btn" href="https://www.ausmal.club/ausmalbilder">Alle Ausmalbilder entdecken</a>
     </div>
+    <div class="rainbow-bar"></div>
 
     <div class="container">
         <h2 class="section-title">Beliebte Kategorien</h2>
@@ -222,6 +252,7 @@
         </div>
     </div>
 
+    <div class="rainbow-bar"></div>
     <footer>
         <p>Eine Ressourcen-Seite für kostenlose Ausmalbilder von <a href="https://www.ausmal.club">ausmal.club</a></p>
         <p>Erstellt mit Liebe von einem Vater dreier Kinder.</p>
